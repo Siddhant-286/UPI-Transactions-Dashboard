@@ -20,16 +20,11 @@ The dashboard reveals a transaction success rate of approximately 67.5%, indicat
 - Step 4: The data was observed to be clean, with appropriate data types assigned to each column. No significant errors or missing values required treatment.
 
 - Step 5: In the report view, a custom theme was applied from the 'View' tab to ensure a consistent and visually appealing design.
+ - Total Transaction Amount 
 
 - Step 6: Added visual filters (Slicers) for key dimensions: Transaction Type, BankNameSent, City, and Gender to allow for interactive data exploration.
 
 - Step 7: Created four Card visuals to display key performance indicators (KPIs):
-
-- Total Transaction Amount
-
-
-- Average Amount status 
-![Amount_status](https://github.com/user-attachments/assets/acd2566a-9f7e-4002-ae36-7c9232672cb3)
 
 - Average Transaction Amount
 ![Snap_Count](https://github.com/user-attachments/assets/c4219cac-8a57-4983-892c-c04e220ee454)
@@ -39,6 +34,9 @@ The dashboard reveals a transaction success rate of approximately 67.5%, indicat
 A Donut Chart to show the proportion of transaction amounts by PaymentMethod (UPI ID, QR Code, Phone Number).
 
 A Pie Chart to visualize the distribution of transactions by Status (Success, Failed, Pending).
+
+- Average Amount status 
+![Amount_status](https://github.com/user-attachments/assets/acd2566a-9f7e-4002-ae36-7c9232672cb3)
 
 Bar Charts to compare the Amount by Gender and Amount by BankNameSent.
 
@@ -67,47 +65,7 @@ Code snippet
      Success Rate = CALCULATE(COUNT('UPI    Transactions'[TransactionID]), 'UPI Transactions'    [Status] = "Success") / COUNT('UPI Transactions'[TransactionID])
 Step 10: Added a title and descriptive labels for all visuals to make the dashboard easy to understand.
 
-Step 11: The final report was published to the Power BI Service to enable sharing and collaboration.
-        
-
-        
-- Step 15 : New measure was created to find total count of customers.
-
-Following DAX expression was written for the same,
-        
-        Count of Customers = COUNT(airline_passenger_satisfaction[ID])
-        
-A card visual was used to represent count of customers.
-
-![Snap_Count](https://user-images.githubusercontent.com/102996550/174090154-424dc1a4-3ff7-41f8-9617-17a2fb205825.jpg)
-
-        
- - Step 16 : New measure was created to find  % of customers,
- 
- Following DAX expression was written to find % of customers,
- 
-         % Customers = (DIVIDE(airline_passenger_satisfaction[Count of Customers], 129880)*100)
- 
- A card visual was used to represent this perecntage.
- 
- Snap of % of customers who preferred business class
- 
- ![Snap_Percentage](https://user-images.githubusercontent.com/102996550/174090653-da02feb4-4775-4a95-affb-a211ca985d07.jpg)
-
- 
- - Step 17 : New measure was created to calculate total distance travelled by flights & a card visual was used to represent total distance.
- 
- Following DAX expression was written to find total distance,
- 
-         Total Distance Travelled = SUM(airline_passenger_satisfaction[Flight Distance])
-    
- A card visual was used to represent this total distance.
- 
- 
- ![Snap_3](https://user-images.githubusercontent.com/102996550/174091618-bf770d6c-34c6-44d4-9f5e-49583a6d5f68.jpg)
- 
- - Step 18 : The report was then published to Power BI Service.
- 
+Step 11: The final report was published to the Power BI Service to enable sharing and collaboration
  
 ![Publish_Message]
 
@@ -115,10 +73,7 @@ A card visual was used to represent count of customers.
 
 ![dashboard_snapo](https://github.com/user-attachments/assets/e9e214fa-0160-49f3-865b-d5be891e4105)
 
- 
  # Report Snapshot (Power BI DESKTOP)
-
- 
 ![Dashboard_upload]( https://github.com/user-attachments/assets/f2740478-b1a7-4e3b-a490-c8db4793d214)
 
 # Insights
